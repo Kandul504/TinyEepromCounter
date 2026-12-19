@@ -1,4 +1,4 @@
-#include "tiny_eeprom_counter.h"
+#include "TinyEepromCounter.h"
 
 TinyEepromCounter::TinyEepromCounter(uint16_t startAddr_, uint8_t slots_, uint8_t step_ = 16) 
     : startAddress(startAddr_), slots(slots_), step(step_),
