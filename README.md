@@ -1,4 +1,4 @@
-# TinyEepromCounter
+# Tiny EEPROM Counter
 
 A step counter library for Arduino and other microcontrollers with limited EEPROM, such as the ATtiny and ATmega series. It spreads writes across several EEPROM cells so no single cell wears out as quickly.
 
@@ -15,7 +15,7 @@ A step counter library for Arduino and other microcontrollers with limited EEPRO
 
 ## How it works
 
-`TinyEepromCounter` writes to a ring buffer in which consecutive values increase by a fixed stride, `step`. The stride must be a power of two.
+`Tiny Eeprom Counter` writes to a ring buffer in which consecutive values increase by a fixed stride, `step`. The stride must be a power of two.
 
 On `begin()`, the library scans the slots for the point where `mem[i] + step != mem[i + 1]`. The slot just before that break is the last written position, `head`.
 
@@ -62,7 +62,7 @@ Actual endurance depends on the specific microcontroller, operating conditions, 
 
 ## Constructor
 
-`TinyEepromCounter(uint16_t startAddress, uint8_t slots = 15, uint8_t step = 16);`
+`Tiny Eeprom Counter(uint16_t startAddress, uint8_t slots = 15, uint8_t step = 16);`
 
 Creates a counter instance.
 
